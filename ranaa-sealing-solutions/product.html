@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RANAA SEALING SOLUTIONS</title>
+<meta name="description" content="Find an oil seal by shaft, housing and width, then send your list on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..125,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#fit-title">Skip to vehicles</a>
+<div class="top">
+  <header class="wrap bar">
+    <a class="brand" href="index.html"><img class="logo" src="IMAGES/logo-mark.png" alt="" width="480" height="319"><img class="logo" src="IMAGES/logo-name.png" alt="RANAA SEALING SOLUTIONS, home" width="640" height="225"></a>
+    <button class="list-btn" type="button" data-open-list>My list (<span id="count">0</span>)</button>
+  </header>
+
+  <main class="wrap hero" id="found" hidden>
+    <div>
+      <a href="index.html">Search again</a>
+      <h1 id="code"></h1>
+      <dl id="facts"></dl>
+      <div class="actions"><button class="btn" id="add" type="button">Add to my list</button>
+      <a id="ask" target="_blank" rel="noopener">Ask about it on WhatsApp</a></div>
+    </div>
+    <svg id="drawing" viewBox="0 0 640 520" role="img" aria-label="Drawing of the seal, front and side"></svg>
+  </main>
+  <div class="wrap hero" id="missing" hidden><div><h1>That code is not in the list.</h1><p><a href="index.html">Search by size or vehicle instead</a></p></div></div>
+  <nav class="wrap doors" aria-label="Main">
+    <a href="index.html#stock"><svg viewBox="0 0 48 48" aria-hidden="true"><g class="i-ring"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="10"/><path d="M24 5v9M24 34v9M5 24h9M34 24h9"/></g></svg><strong>Sizes</strong><span>Browse every seal by vehicle, type and material.</span></a>
+    <a href="index.html#measure"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 12h40M12 12v24l5-5V12M20 12v4M25 12v4"/><path class="i-jaw" d="M30 12v19l5 5V12"/></svg><strong>How to measure</strong><span>No numbers on the old seal? Take three quick measurements.</span></a>
+    <a href="index.html#materials"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 28V9a5 5 0 0 1 10 0v19a9 9 0 1 1-10 0Z"/><path class="i-heat" d="M24 35V14"/><circle cx="24" cy="35" r="3"/></svg><strong>Materials</strong><span>Hot engine or cold mornings? Pick the right rubber.</span></a>
+    <a href="index.html#contact"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 9h36v24H22l-9 8v-8H6Z"/><g class="i-dots"><path d="M15 21h.1"/><path d="M24 21h.1"/><path d="M33 21h.1"/></g></svg><strong>Contact</strong><span>Still not sure? Send us a photo of the old one.</span></a>
+  </nav>
+</div>
+
+<div class="wrap fit-wrap">
+  <h2 id="fit-title">Vehicles that use this seal</h2>
+  <p class="sample">These vehicles are samples. The real ones go in here.</p>
+  <p id="no-fits" hidden>No vehicles are listed for this seal yet. Ask us to check yours.</p>
+  <div id="fits"></div>
+  <div id="same" hidden><h2>Same size, different make-up</h2><ul id="others"></ul></div>
+</div>
+
+<script src="shop.js"></script>
+<script src="common.js"></script>
+<script src="background.js"></script>
+<script src="product.js"></script>
+</body>
+</html>

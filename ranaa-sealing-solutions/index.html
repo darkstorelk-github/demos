@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RANAA SEALING SOLUTIONS</title>
+<meta name="description" content="Find an oil seal by shaft, housing and width, then send your list on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..125,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#stock">Skip to sizes</a>
+<div class="top">
+  <header class="wrap bar">
+    <a class="brand" href="#"><img class="logo" src="IMAGES/logo-mark.png" alt="" width="480" height="319"><img class="logo" src="IMAGES/logo-name.png" alt="RANAA SEALING SOLUTIONS, home" width="640" height="225"></a>
+    <button class="list-btn" type="button" data-open-list>My list (<span id="count">0</span>)</button>
+  </header>
+
+  <main class="wrap hero">
+    <div class="finder">
+      <h1>Find your oil seal as you type.</h1>
+      <p>Use the product code, the size or the vehicle.</p>
+      <form id="search-form" autocomplete="off">
+        <label class="sr" for="search">Search oil seals</label>
+        <input id="search" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions" placeholder="35 52 7" spellcheck="false">
+        <button class="btn" type="submit">Search</button>
+        <div id="suggestions" role="listbox" aria-label="Matching seals" hidden></div>
+      </form>
+      <p id="hint" role="status"></p>
+      <a class="btn whatsapp" id="ask" target="_blank" rel="noopener">Contact us on WhatsApp</a>
+    </div>
+    <svg id="drawing" viewBox="0 0 640 520" role="img" aria-label="Drawing of the seal, front and side"></svg>
+  </main>
+  <nav class="wrap doors" aria-label="Main">
+    <a href="#stock"><svg viewBox="0 0 48 48" aria-hidden="true"><g class="i-ring"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="10"/><path d="M24 5v9M24 34v9M5 24h9M34 24h9"/></g></svg><strong>Sizes</strong><span>Browse every seal by vehicle, type and material.</span></a>
+    <a href="#measure"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 12h40M12 12v24l5-5V12M20 12v4M25 12v4"/><path class="i-jaw" d="M30 12v19l5 5V12"/></svg><strong>How to measure</strong><span>No numbers on the old seal? Take three quick measurements.</span></a>
+    <a href="#materials"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 28V9a5 5 0 0 1 10 0v19a9 9 0 1 1-10 0Z"/><path class="i-heat" d="M24 35V14"/><circle cx="24" cy="35" r="3"/></svg><strong>Materials</strong><span>Hot engine or cold mornings? Pick the right rubber.</span></a>
+    <a href="#contact"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 9h36v24H22l-9 8v-8H6Z"/><g class="i-dots"><path d="M15 21h.1"/><path d="M24 21h.1"/><path d="M33 21h.1"/></g></svg><strong>Contact</strong><span>Still not sure? Send us a photo of the old one.</span></a>
+  </nav>
+</div>
+
+<section id="stock" class="wrap stock">
+  <div class="stock-side">
+  <h2>Sizes</h2>
+  <p class="sample">These codes and vehicles are samples. The real stock goes in here.</p>
+  <div class="filters">
+    <label>Vehicle<select id="kind"><option value="">All vehicles</option></select></label>
+    <label>Type<select id="type"><option value="">All types</option></select></label>
+    <label>Material<select id="material"><option value="">All materials</option></select></label>
+  </div>
+  </div>
+  <div>
+  <p id="filtered" hidden><span id="filtered-text"></span><button type="button" class="plain" id="show-all">Show all seals</button></p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Code</th><th>Size in mm</th><th class="wide">Material</th><th><span class="sr">Add</span></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p id="empty" hidden>No seal matches all three choices. Set one of them back to all.</p>
+  </div>
+</section>
+
+<section id="measure" class="band">
+  <div class="wrap measure" data-step="0">
+    <h2>No numbers on the old seal? Measure it.</h2>
+    <svg class="gauge" viewBox="0 0 640 470" role="img" aria-label="Where to measure shaft, housing and width">
+      <circle cx="215" cy="210" r="157" fill="none" style="stroke:var(--seal)" stroke-width="62"/>
+      <circle cx="215" cy="210" r="143" fill="none" style="stroke:var(--spring)" stroke-width="5" stroke-dasharray="4 3"/>
+      <rect x="455" y="84" width="110" height="252" style="fill:var(--shaft)"/>
+      <path style="fill:var(--seal)" d="M480 22h60v14h-46v24l34 5v13l-16 6-18-17h-14ZM480 398h60v-14h-46v-24l34-5v-13l-16-6-18 17h-14Z"/>
+      <g class="m-0"><path d="M89 210h252M89 198v24M341 198v24"/><text x="215" y="194">Shaft</text></g>
+      <g class="m-1"><path d="M27 424h376M27 412v24M403 412v24"/><text x="215" y="458">Housing</text></g>
+      <g class="m-2"><path d="M480 424h60M480 412v24M540 412v24"/><text x="510" y="458">Width</text></g>
+    </svg>
+    <ol>
+      <li><h3>Shaft</h3><p>Measure the shaft where the seal runs, not the hole in the seal. The lip is made slightly smaller so that it grips.</p></li>
+      <li><h3>Housing</h3><p>Measure the bore the seal is pressed into. The outside of the seal is made slightly larger for a tight fit.</p></li>
+      <li><h3>Width</h3><p>Measure how thick the seal is from face to face, and check how deep the housing is.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="materials" class="wrap">
+  <h2>Choose the rubber by heat</h2>
+  <p class="lead">Typical working ranges. The exact limit depends on the maker, the oil and the shaft speed, so ask if you are close to the edge.</p>
+  <div class="heat">
+    <div class="row"><h3>Nitrile (NBR)</h3><p>The everyday choice for mineral oil and grease.</p><div class="track"><i style="--a:-40;--b:100;--c:var(--nbr)"></i></div><span>−40 to 100 °C</span></div>
+    <div class="row"><h3>Silicone (VMQ)</h3><p>Stays soft in the cold. Not suited to every oil.</p><div class="track"><i style="--a:-50;--b:180;--c:#c8371f"></i></div><span>−50 to 180 °C</span></div>
+    <div class="row"><h3>Viton type (FKM)</h3><p>For hot engines and harsher fluids.</p><div class="track"><i style="--a:-20;--b:200;--c:#74412a"></i></div><span>−20 to 200 °C</span></div>
+  </div>
+</section>
+
+<section id="contact" class="band dark">
+  <div class="wrap contact">
+    <div>
+      <h2>Not sure which one? Send a photo.</h2>
+      <p>A clear picture of the old seal and where it came from is usually enough to start.</p>
+      <a class="btn" id="wa" target="_blank" rel="noopener">Ask on WhatsApp</a>
+    </div>
+    <dl>
+      <dt>Phone</dt><dd data-shop="phone">Phone number goes here</dd>
+      <dt>Address</dt><dd data-shop="address">Shop address goes here</dd>
+      <dt>Open</dt><dd data-shop="hours">Opening hours go here</dd>
+    </dl>
+  </div>
+</section>
+
+<script src="shop.js"></script>
+<script src="common.js"></script>
+<script src="background.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
